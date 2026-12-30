@@ -1,0 +1,751 @@
+Order_ID,Order_Date,Product,Category,Price,Quantity,Sales
+ORD1732,,Electric Kettle,Home & Kitchen,1099,4,4396
+ORD1579,10/28/2025,Power Bank,Electronics,1299,2,2598
+ORD1257,5/20/2025,Women's Kurti,Clothing,854,1,854
+ORD1099,,Water Bottle,Home & Kitchen,332,1,332
+ORD1363,7/20/2025,Water Bottle,Home & Kitchen,349,3,1047
+ORD1062,2/3/2025,Mixer Grinder,Home & Kitchen,2999,5,14995
+ORD1583,10/29/2025,Smart Watch,Electronics,3324,1,3324
+ORD1245,5/11/2025,Electric Kettle,Home & Kitchen,1099,2,2198
+ORD1747,12/31/2025,Smart Watch,Electronics,3499,3,10497
+ORD1532,10/11/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1696,12/7/2025,Denim Jeans,Clothing,1499,2,2998
+ORD1252,5/17/2025,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1643,11/16/2025,Men's T-Shirt,Clothing,499,2,998
+ORD1160,3/21/2025,Women's Kurti,Clothing,899,4,3596
+ORD1143,3/10/2025,Python Programming Book,Books,599,1,599
+ORD1478,9/20/2025,USB Keyboard,Electronics,899,3,2697
+ORD1169,3/27/2025,Hoodie,Clothing,1234,1,1234
+ORD1205,4/25/2025,Hoodie,Clothing,1299,1,1299
+ORD1453,9/5/2025,Power Bank,Electronics,1234,1,1234
+Unknown,6/22/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1611,11/4/2025,Wireless Mouse,Electronics,699,1,699
+ORD1680,11/30/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1054,1/28/2025,Hoodie,Clothing,1299,1,1299
+ORD1014,1/9/2025,Men's T-Shirt,Clothing,474,5,2370
+ORD1154,3/16/2025,Dumbbell Set,Sports,2374,5,11870
+ORD1722,12/18/2025,Water Bottle,Home & Kitchen,314,1,314
+ORD1279,6/4/2025,Smart Watch,Electronics,3149,2,6298
+ORD1421,8/21/2025,Hoodie,Clothing,1234,1,1234
+Unknown,9/8/2025,Women's Kurti,Clothing,809,1,809
+ORD1319,6/29/2025,Women's Kurti,Clothing,899,3,2697
+ORD1035,1/18/2025,Notebook Set,Books,189,5,945
+ORD1636,11/13/2025,Python Programming Book,Books,599,1,599
+ORD1723,12/18/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1218,5/1/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1546,10/18/2025,Water Bottle,Home & Kitchen,332,1,332
+ORD1390,8/3/2025,Wireless Mouse,Electronics,699,2,1398
+ORD1492,9/27/2025,USB Keyboard,Electronics,854,1,854
+ORD1494,9/28/2025,Cricket Bat,Sports,1899,2,3798
+ORD1736,12/25/2025,Hoodie,Clothing,1299,1,1299
+ORD1443,8/30/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1423,8/23/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1322,7/1/2025,Smart Watch,Electronics,3499,1,3499
+ORD1483,,USB Keyboard,Electronics,899,1,899
+ORD1360,7/19/2025,Mixer Grinder,Home & Kitchen,2699,3,8097
+ORD1337,,USB Keyboard,Electronics,899,4,3596
+ORD1274,6/3/2025,Football,Sports,799,1,799
+ORD1497,9/29/2025,Mixer Grinder,Home & Kitchen,2849,1,2849
+ORD1604,11/3/2025,Unknown,Home & Kitchen,349,1,349
+ORD1473,9/17/2025,Water Bottle,Home & Kitchen,332,3,996
+ORD1566,10/25/2025,Hoodie,Clothing,1299,4,5196
+ORD1619,11/7/2025,Python Programming Book,Books,569,1,569
+ORD1630,11/11/2025,Wireless Mouse,Electronics,699,1,699
+ORD1380,7/29/2025,Water Bottle,Home & Kitchen,314,3,942
+ORD1657,11/18/2025,Yoga Mat,Sports,664,1,664
+ORD1607,11/3/2025,Wireless Mouse,Electronics,664,2,1328
+ORD1058,2/2/2025,Women's Kurti,Clothing,899,3,2697
+ORD1236,5/9/2025,Cricket Bat,Sports,1709,1,1709
+ORD1656,,Notebook Set,Books,189,1,189
+ORD1707,12/11/2025,Women's Kurti,Clothing,899,1,899
+ORD1395,8/6/2025,USB Keyboard,Electronics,809,1,809
+ORD1309,,Denim Jeans,Clothing,1499,4,5996
+ORD1737,12/25/2025,Cricket Bat,Sports,1709,2,3418
+ORD1709,12/11/2025,Unknown,Clothing,1499,1,1499
+ORD1624,11/10/2025,Women's Kurti,Clothing,899,4,3596
+ORD1526,10/9/2025,Football,Sports,799,1,799
+ORD1699,12/7/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1095,2/17/2025,Yoga Mat,Sports,699,1,699
+ORD1111,2/23/2025,Power Bank,Electronics,1169,1,1169
+ORD1361,7/19/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1420,8/21/2025,Unknown,Clothing,499,2,998
+ORD1743,12/28/2025,Smart Watch,Electronics,3324,1,3324
+ORD1404,8/12/2025,Non-Stick Pan,Home & Kitchen,719,4,2876
+ORD1126,3/1/2025,Dumbbell Set,Sports,2374,1,2374
+ORD1633,11/13/2025,Yoga Mat,Sports,699,3,2097
+ORD1386,8/1/2025,Unknown,Books,179,1,179
+ORD1187,4/9/2025,Smart Watch,Electronics,3499,2,6998
+ORD1286,6/9/2025,Notebook Set,Books,199,2,398
+ORD1393,8/4/2025,Hoodie,Clothing,1299,3,3897
+ORD1090,2/15/2025,Men's T-Shirt,Clothing,449,1,449
+ORD1563,10/24/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1426,8/23/2025,USB Keyboard,Electronics,899,3,2697
+ORD1064,2/4/2025,Python Programming Book,Books,599,1,599
+ORD1149,3/13/2025,USB Keyboard,Electronics,899,3,2697
+ORD1409,8/17/2025,Self-Help Book,Books,332,2,664
+ORD1659,11/20/2025,Power Bank,Electronics,1299,1,1299
+ORD1067,2/6/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1571,10/27/2025,Electric Kettle,Home & Kitchen,1099,3,3297
+ORD1010,1/6/2025,USB Keyboard,Electronics,854,1,854
+ORD1746,12/30/2025,Cricket Bat,Sports,1804,1,1804
+ORD1672,11/27/2025,Self-Help Book,Books,332,3,996
+ORD1203,,Power Bank,Electronics,1234,3,3702
+ORD1317,6/28/2025,Hoodie,Clothing,1299,1,1299
+ORD1141,3/8/2025,Denim Jeans,Clothing,1499,3,4497
+ORD1465,9/16/2025,Smart Watch,Electronics,3499,4,13996
+ORD1408,8/16/2025,Bluetooth Headphones,Electronics,1999,3,5997
+ORD1065,2/5/2025,Women's Kurti,Clothing,809,4,3236
+ORD1427,8/23/2025,Mixer Grinder,Home & Kitchen,2849,2,5698
+ORD1500,10/1/2025,Notebook Set,Books,189,2,378
+ORD1438,8/29/2025,Wireless Mouse,Electronics,629,1,629
+ORD1552,10/20/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1603,11/3/2025,Men's T-Shirt,Clothing,449,3,1347
+ORD1377,7/28/2025,Yoga Mat,Sports,629,1,629
+ORD1569,10/26/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1278,6/4/2025,USB Keyboard,Electronics,899,1,899
+ORD1620,11/9/2025,Wireless Mouse,Electronics,699,3,2097
+ORD1410,8/17/2025,Non-Stick Pan,Home & Kitchen,719,2,1438
+ORD1327,7/2/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1284,6/7/2025,Bluetooth Headphones,Electronics,1799,1,1799
+ORD1703,12/8/2025,Yoga Mat,Sports,629,4,2516
+ORD1639,11/14/2025,Wireless Mouse,Electronics,629,3,1887
+ORD1237,5/9/2025,Smart Watch,Electronics,3324,2,6648
+ORD1718,12/17/2025,Water Bottle,Home & Kitchen,349,2,698
+ORD1533,10/12/2025,Hoodie,Clothing,1299,2,2598
+ORD1240,5/10/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1272,6/1/2025,Denim Jeans,Clothing,1424,1,1424
+ORD1389,8/2/2025,Football,Sports,799,2,1598
+ORD1139,3/8/2025,Denim Jeans,Clothing,1499,3,4497
+ORD1712,12/12/2025,Power Bank,Electronics,1234,2,2468
+ORD1446,9/1/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1621,11/9/2025,Dumbbell Set,Sports,2374,2,4748
+ORD1559,10/22/2025,Bluetooth Headphones,Electronics,1999,5,9995
+ORD1061,2/2/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1253,5/17/2025,Smart Watch,Electronics,3499,2,6998
+ORD1744,12/29/2025,Smart Watch,Electronics,3324,1,3324
+ORD1128,3/2/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1501,10/1/2025,Women's Kurti,Clothing,899,5,4495
+ORD1564,10/24/2025,Cricket Bat,Sports,1899,1,1899
+ORD1347,7/13/2025,Yoga Mat,Sports,699,2,1398
+ORD1271,6/1/2025,Power Bank,Electronics,1299,1,1299
+ORD1692,12/5/2025,Bluetooth Headphones,Electronics,1999,4,7996
+ORD1300,6/18/2025,Unknown,Home & Kitchen,1099,2,2198
+ORD1597,10/31/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1075,2/10/2025,Wireless Mouse,Electronics,629,1,629
+ORD1193,4/13/2025,Women's Kurti,Clothing,899,1,899
+ORD1129,3/3/2025,Self-Help Book,Books,332,1,332
+ORD1528,10/10/2025,Football,Sports,799,2,1598
+ORD1110,2/23/2025,Cricket Bat,Sports,1899,2,3798
+ORD1026,1/15/2025,Wireless Mouse,Electronics,699,1,699
+ORD1479,9/21/2025,Non-Stick Pan,Home & Kitchen,799,4,3196
+ORD1550,10/19/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1397,,Notebook Set,Books,199,1,199
+ORD1335,7/6/2025,Electric Kettle,Home & Kitchen,1099,2,2198
+ORD1100,2/18/2025,Hoodie,Clothing,1169,1,1169
+ORD1025,1/15/2025,Men's T-Shirt,Clothing,499,5,2495
+ORD1716,12/16/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1662,11/21/2025,Non-Stick Pan,Home & Kitchen,719,3,2157
+ORD1396,8/6/2025,Self-Help Book,Books,349,3,1047
+ORD1721,,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1587,10/29/2025,Football,Sports,799,4,3196
+ORD1505,10/2/2025,Smart Watch,Electronics,3499,1,3499
+ORD1071,2/7/2025,Bluetooth Headphones,Electronics,1999,3,5997
+ORD1516,10/6/2025,Notebook Set,Books,189,3,567
+ORD1467,9/16/2025,Cricket Bat,Sports,1804,3,5412
+ORD1673,11/28/2025,Bluetooth Headphones,Electronics,1899,2,3798
+ORD1180,4/6/2025,Power Bank,Electronics,1299,3,3897
+ORD1598,10/31/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1328,7/2/2025,Mixer Grinder,Home & Kitchen,2999,2,5998
+ORD1675,11/28/2025,Power Bank,Electronics,1299,2,2598
+ORD1658,11/19/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1221,5/2/2025,Cricket Bat,Sports,1899,3,5697
+ORD1432,,Bluetooth Headphones,Electronics,1799,2,3598
+ORD1689,12/4/2025,Self-Help Book,Books,314,3,942
+ORD1529,10/10/2025,Self-Help Book,Books,349,1,349
+ORD1345,7/12/2025,Python Programming Book,Books,569,3,1707
+ORD1586,10/29/2025,Dumbbell Set,Sports,2499,4,9996
+ORD1557,10/21/2025,Mixer Grinder,Home & Kitchen,2999,3,8997
+ORD1511,10/4/2025,Women's Kurti,Clothing,854,1,854
+ORD1023,1/14/2025,Notebook Set,Books,189,1,189
+ORD1626,11/10/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1229,5/5/2025,USB Keyboard,Electronics,899,1,899
+ORD1003,1/2/2025,Women's Kurti,Clothing,899,4,3596
+ORD1233,5/7/2025,Hoodie,Clothing,1299,2,2598
+ORD1468,9/17/2025,USB Keyboard,Electronics,899,5,4495
+ORD1260,5/22/2025,Power Bank,Electronics,1299,1,1299
+ORD1660,11/20/2025,Dumbbell Set,Sports,2499,2,4998
+ORD1687,12/2/2025,Wireless Mouse,Electronics,664,2,1328
+ORD1116,2/25/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1372,7/25/2025,Football,Sports,719,2,1438
+Unknown,10/20/2025,USB Keyboard,Electronics,809,2,1618
+ORD1717,12/16/2025,Women's Kurti,Clothing,899,1,899
+ORD1066,,Notebook Set,Books,179,5,895
+ORD1052,1/26/2025,Cricket Bat,Sports,1804,2,3608
+ORD1725,12/19/2025,Unknown,Sports,664,3,1992
+ORD1595,10/30/2025,Hoodie,Clothing,1299,1,1299
+ORD1391,8/4/2025,Mixer Grinder,Home & Kitchen,2999,3,8997
+ORD1273,6/1/2025,Unknown,Electronics,1234,1,1234
+ORD1635,11/13/2025,Bluetooth Headphones,Electronics,1799,1,1799
+ORD1329,,Mixer Grinder,Home & Kitchen,2999,2,5998
+ORD1472,9/17/2025,Wireless Mouse,Electronics,699,1,699
+ORD1506,10/2/2025,Wireless Mouse,Electronics,699,1,699
+ORD1458,,USB Keyboard,Electronics,899,1,899
+ORD1614,11/4/2025,Hoodie,Clothing,1234,1,1234
+ORD1194,4/14/2025,USB Keyboard,Electronics,854,1,854
+ORD1295,6/14/2025,Electric Kettle,Home & Kitchen,989,2,1978
+ORD1634,11/13/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1098,2/18/2025,Electric Kettle,Home & Kitchen,1099,4,4396
+ORD1150,3/14/2025,Python Programming Book,Books,599,1,599
+ORD1535,10/13/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1192,4/12/2025,Cricket Bat,Sports,1709,1,1709
+ORD1575,10/27/2025,Non-Stick Pan,Home & Kitchen,759,2,1518
+ORD1524,10/9/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1055,1/31/2025,Women's Kurti,Clothing,899,1,899
+ORD1412,8/17/2025,Unknown,Home & Kitchen,349,2,698
+ORD1307,6/22/2025,Self-Help Book,Books,349,5,1745
+ORD1047,1/23/2025,Notebook Set,Books,179,3,537
+ORD1388,8/2/2025,Notebook Set,Books,189,3,567
+ORD1262,,Hoodie,Clothing,1299,1,1299
+ORD1378,,Notebook Set,Books,189,2,378
+ORD1133,3/3/2025,Yoga Mat,Sports,629,4,2516
+ORD1223,5/3/2025,Dumbbell Set,Sports,2499,2,4998
+ORD1334,7/6/2025,Cricket Bat,Sports,1899,2,3798
+ORD1702,12/8/2025,Wireless Mouse,Electronics,664,1,664
+ORD1049,1/24/2025,Hoodie,Clothing,1299,5,6495
+ORD1135,,Wireless Mouse,Electronics,664,3,1992
+ORD1714,12/14/2025,Electric Kettle,Home & Kitchen,1099,5,5495
+ORD1243,5/11/2025,Unknown,Electronics,1999,2,3998
+ORD1641,11/14/2025,Cricket Bat,Sports,1709,1,1709
+ORD1056,2/1/2025,Denim Jeans,Clothing,1499,2,2998
+ORD1499,9/30/2025,Notebook Set,Books,199,1,199
+ORD1447,9/1/2025,Self-Help Book,Books,314,1,314
+ORD1142,3/9/2025,Wireless Mouse,Electronics,664,1,664
+ORD1663,11/21/2025,USB Keyboard,Electronics,899,1,899
+ORD1189,4/9/2025,Denim Jeans,Clothing,1499,4,5996
+ORD1353,7/16/2025,Hoodie,Clothing,1169,2,2338
+ORD1121,2/27/2025,Football,Sports,799,1,799
+ORD1109,2/23/2025,Unknown,Clothing,474,5,2370
+ORD1290,6/12/2025,Football,Sports,799,2,1598
+ORD1430,8/26/2025,Unknown,Sports,759,3,2277
+ORD1582,10/29/2025,Unknown,Electronics,3499,1,3499
+ORD1474,9/18/2025,Electric Kettle,Home & Kitchen,1044,2,2088
+ORD1206,4/26/2025,Wireless Mouse,Electronics,629,2,1258
+ORD1358,7/18/2025,Unknown,Books,199,1,199
+ORD1004,1/3/2025,USB Keyboard,Electronics,899,2,1798
+ORD1059,2/2/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1224,5/4/2025,Football,Sports,799,4,3196
+ORD1102,2/19/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1749,12/31/2025,Denim Jeans,Clothing,1349,1,1349
+ORD1222,5/3/2025,USB Keyboard,Electronics,899,3,2697
+ORD1464,9/15/2025,Hoodie,Clothing,1234,4,4936
+ORD1368,7/23/2025,Cricket Bat,Sports,1899,3,5697
+ORD1210,4/27/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1053,1/26/2025,Denim Jeans,Clothing,1424,4,5696
+ORD1018,1/10/2025,USB Keyboard,Electronics,899,1,899
+ORD1230,5/6/2025,Unknown,Home & Kitchen,2849,1,2849
+ORD1301,6/19/2025,Notebook Set,Books,179,1,179
+ORD1147,3/12/2025,Electric Kettle,Home & Kitchen,1099,3,3297
+ORD1051,1/26/2025,Football,Sports,799,1,799
+ORD1700,12/8/2025,Water Bottle,Home & Kitchen,332,2,664
+ORD1156,3/18/2025,Women's Kurti,Clothing,899,2,1798
+ORD1400,8/9/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1519,10/8/2025,Self-Help Book,Books,349,2,698
+ORD1249,5/15/2025,Power Bank,Electronics,1169,1,1169
+ORD1250,5/16/2025,Bluetooth Headphones,Electronics,1899,5,9495
+ORD1627,11/11/2025,Smart Watch,Electronics,3499,3,10497
+ORD1653,11/18/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1031,1/17/2025,Power Bank,Electronics,1299,1,1299
+ORD1739,12/26/2025,Self-Help Book,Books,349,1,349
+ORD1118,,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1117,2/26/2025,Yoga Mat,Sports,664,2,1328
+ORD1297,6/16/2025,Self-Help Book,Books,332,2,664
+ORD1593,10/30/2025,Smart Watch,Electronics,3324,1,3324
+ORD1028,1/16/2025,Cricket Bat,Sports,1804,1,1804
+ORD1320,6/29/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1201,4/22/2025,Python Programming Book,Books,599,1,599
+ORD1354,7/16/2025,Mixer Grinder,Home & Kitchen,2849,5,14245
+ORD1693,12/5/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1613,11/4/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1281,6/4/2025,Water Bottle,Home & Kitchen,332,3,996
+ORD1728,12/21/2025,Denim Jeans,Clothing,1424,5,7120
+ORD1602,11/2/2025,Water Bottle,Home & Kitchen,349,5,1745
+ORD1509,10/3/2025,Women's Kurti,Clothing,899,1,899
+ORD1024,1/14/2025,Unknown,Electronics,3499,5,17495
+ORD1460,9/11/2025,Power Bank,Electronics,1299,1,1299
+ORD1481,9/23/2025,Water Bottle,Home & Kitchen,349,3,1047
+ORD1155,3/18/2025,Women's Kurti,Clothing,899,1,899
+ORD1661,11/21/2025,Electric Kettle,Home & Kitchen,1044,3,3132
+ORD1558,10/21/2025,Cricket Bat,Sports,1804,1,1804
+ORD1324,7/1/2025,Notebook Set,Books,189,3,567
+ORD1454,9/5/2025,Water Bottle,Home & Kitchen,332,1,332
+ORD1735,12/25/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1263,5/24/2025,Water Bottle,Home & Kitchen,314,1,314
+ORD1083,2/12/2025,Bluetooth Headphones,Electronics,1899,2,3798
+ORD1352,7/15/2025,Self-Help Book,Books,349,1,349
+ORD1669,11/26/2025,Notebook Set,Books,199,3,597
+ORD1039,1/20/2025,Notebook Set,Books,199,2,398
+ORD1369,7/23/2025,Water Bottle,Home & Kitchen,332,3,996
+ORD1011,1/7/2025,Men's T-Shirt,Clothing,474,1,474
+ORD1351,7/14/2025,Women's Kurti,Clothing,899,1,899
+ORD1033,1/17/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1359,,Hoodie,Clothing,1299,3,3897
+ORD1720,12/18/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1282,6/5/2025,Yoga Mat,Sports,629,1,629
+ORD1402,8/10/2025,Electric Kettle,Home & Kitchen,1044,1,1044
+ORD1690,12/4/2025,Hoodie,Clothing,1299,1,1299
+ORD1415,8/18/2025,Notebook Set,Books,199,2,398
+ORD1671,11/27/2025,Football,Sports,799,2,1598
+ORD1306,6/22/2025,Smart Watch,Electronics,3324,4,13296
+ORD1366,7/23/2025,Power Bank,Electronics,1299,4,5196
+ORD1214,4/29/2025,Denim Jeans,Clothing,1424,4,5696
+ORD1134,3/4/2025,USB Keyboard,Electronics,854,5,4270
+ORD1565,10/25/2025,Python Programming Book,Books,599,1,599
+ORD1008,1/5/2025,Wireless Mouse,Electronics,699,2,1398
+ORD1418,,Notebook Set,Books,189,4,756
+ORD1599,11/1/2025,Power Bank,Electronics,1299,2,2598
+ORD1188,4/9/2025,Water Bottle,Home & Kitchen,332,1,332
+ORD1123,,Men's T-Shirt,Clothing,449,1,449
+ORD1041,1/20/2025,Men's T-Shirt,Clothing,499,3,1497
+ORD1305,6/20/2025,Women's Kurti,Clothing,899,2,1798
+ORD1413,8/17/2025,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1545,10/17/2025,Smart Watch,Electronics,3499,1,3499
+ORD1173,4/3/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1285,,Women's Kurti,Clothing,899,1,899
+ORD1677,11/29/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1241,5/10/2025,Cricket Bat,Sports,1804,1,1804
+ORD1678,11/29/2025,Dumbbell Set,Sports,2499,2,4998
+ORD1615,11/5/2025,Python Programming Book,Books,539,3,1617
+ORD1425,8/23/2025,Dumbbell Set,Sports,2499,3,7497
+ORD1539,10/14/2025,Hoodie,Clothing,1299,2,2598
+ORD1246,5/12/2025,Python Programming Book,Books,599,2,1198
+ORD1057,2/2/2025,Wireless Mouse,Electronics,629,1,629
+ORD1706,12/11/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1072,2/8/2025,Men's T-Shirt,Clothing,499,3,1497
+ORD1574,10/27/2025,Unknown,Books,199,2,398
+ORD1146,3/11/2025,Power Bank,Electronics,1169,5,5845
+ORD1091,2/15/2025,Football,Sports,799,1,799
+ORD1167,3/24/2025,Bluetooth Headphones,Electronics,1899,2,3798
+ORD1431,8/27/2025,Smart Watch,Electronics,3499,2,6998
+ORD1171,3/30/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1311,6/23/2025,Yoga Mat,Sports,699,2,1398
+ORD1512,10/5/2025,Denim Jeans,Clothing,1499,2,2998
+ORD1640,,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1573,10/27/2025,Wireless Mouse,Electronics,629,3,1887
+ORD1244,5/11/2025,Wireless Mouse,Electronics,664,1,664
+ORD1088,2/15/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1215,4/29/2025,Yoga Mat,Sports,699,1,699
+ORD1174,4/3/2025,Notebook Set,Books,199,1,199
+ORD1606,11/3/2025,Python Programming Book,Books,599,2,1198
+ORD1292,6/12/2025,Water Bottle,Home & Kitchen,349,2,698
+ORD1591,10/30/2025,Cricket Bat,Sports,1804,1,1804
+ORD1119,,Cricket Bat,Sports,1899,3,5697
+ORD1120,2/27/2025,Women's Kurti,Clothing,809,1,809
+ORD1601,11/2/2025,Python Programming Book,Books,569,1,569
+ORD1450,9/3/2025,Women's Kurti,Clothing,809,4,3236
+ORD1670,,Smart Watch,Electronics,3499,4,13996
+ORD1701,12/8/2025,Power Bank,Electronics,1234,5,6170
+ORD1510,10/3/2025,Unknown,Books,599,2,1198
+ORD1163,3/23/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1321,6/30/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1115,2/25/2025,Power Bank,Electronics,1299,1,1299
+ORD1159,3/20/2025,Unknown,Clothing,1424,3,4272
+ORD1151,3/15/2025,Water Bottle,Home & Kitchen,349,2,698
+ORD1376,7/28/2025,Unknown,Electronics,899,1,899
+ORD1568,10/25/2025,Men's T-Shirt,Clothing,499,2,998
+ORD1032,1/17/2025,Wireless Mouse,Electronics,629,1,629
+ORD1448,9/2/2025,Cricket Bat,Sports,1899,3,5697
+ORD1021,1/12/2025,Women's Kurti,Clothing,899,4,3596
+ORD1114,2/25/2025,Non-Stick Pan,Home & Kitchen,719,1,719
+ORD1668,11/25/2025,Smart Watch,Electronics,3499,4,13996
+ORD1001,1/1/2025,Unknown,Home & Kitchen,349,1,349
+ORD1424,8/23/2025,Python Programming Book,Books,599,1,599
+ORD1650,11/17/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1382,7/30/2025,Football,Sports,759,2,1518
+ORD1508,,Water Bottle,Home & Kitchen,332,1,332
+ORD1259,5/21/2025,Football,Sports,799,4,3196
+ORD1740,12/27/2025,Football,Sports,719,5,3595
+ORD1315,6/27/2025,Hoodie,Clothing,1234,3,3702
+ORD1666,11/23/2025,Python Programming Book,Books,599,2,1198
+ORD1136,3/5/2025,Self-Help Book,Books,349,2,698
+ORD1750,,Cricket Bat,Sports,1709,2,3418
+ORD1005,1/3/2025,Cricket Bat,Sports,1899,1,1899
+ORD1419,8/21/2025,Smart Watch,Electronics,3499,1,3499
+ORD1325,7/1/2025,Electric Kettle,Home & Kitchen,1044,4,4176
+ORD1331,7/5/2025,Self-Help Book,Books,332,3,996
+ORD1504,10/2/2025,Cricket Bat,Sports,1899,2,3798
+ORD1340,7/9/2025,Python Programming Book,Books,569,1,569
+Unknown,6/17/2025,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1081,,Water Bottle,Home & Kitchen,349,1,349
+ORD1612,11/4/2025,Wireless Mouse,Electronics,629,2,1258
+ORD1027,1/16/2025,Non-Stick Pan,Home & Kitchen,719,2,1438
+ORD1485,9/24/2025,Football,Sports,799,2,1598
+ORD1217,4/30/2025,Denim Jeans,Clothing,1424,2,2848
+ORD1570,10/26/2025,Hoodie,Clothing,1299,1,1299
+ORD1344,7/11/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1548,10/18/2025,Football,Sports,799,1,799
+ORD1578,10/28/2025,Smart Watch,Electronics,3499,2,6998
+ORD1365,7/22/2025,Bluetooth Headphones,Electronics,1899,3,5697
+ORD1436,8/29/2025,Bluetooth Headphones,Electronics,1899,3,5697
+ORD1148,3/13/2025,Bluetooth Headphones,Electronics,1999,4,7996
+ORD1015,1/9/2025,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1175,4/4/2025,Wireless Mouse,Electronics,699,5,3495
+Unknown,2/14/2025,Bluetooth Headphones,Electronics,1799,1,1799
+ORD1371,7/24/2025,Power Bank,Electronics,1234,1,1234
+ORD1166,3/24/2025,Wireless Mouse,Electronics,699,1,699
+ORD1674,11/28/2025,Yoga Mat,Sports,699,2,1398
+ORD1336,7/8/2025,Football,Sports,799,1,799
+ORD1060,2/2/2025,Cricket Bat,Sports,1899,2,3798
+ORD1664,11/23/2025,USB Keyboard,Electronics,899,4,3596
+ORD1471,9/17/2025,Self-Help Book,Books,349,2,698
+ORD1165,3/24/2025,Bluetooth Headphones,Electronics,1899,3,5697
+ORD1355,,Power Bank,Electronics,1299,4,5196
+ORD1452,9/4/2025,Notebook Set,Books,199,2,398
+ORD1293,6/13/2025,Football,Sports,799,2,1598
+ORD1042,1/21/2025,Power Bank,Electronics,1169,1,1169
+ORD1362,7/20/2025,Men's T-Shirt,Clothing,499,4,1996
+ORD1330,7/3/2025,Hoodie,Clothing,1234,1,1234
+ORD1543,10/16/2025,Power Bank,Electronics,1234,5,6170
+ORD1080,,USB Keyboard,Electronics,809,1,809
+ORD1592,10/30/2025,Men's T-Shirt,Clothing,499,2,998
+ORD1029,1/16/2025,Self-Help Book,Books,349,1,349
+ORD1581,10/29/2025,Denim Jeans,Clothing,1349,4,5396
+ORD1514,10/5/2025,Wireless Mouse,Electronics,699,1,699
+ORD1531,10/11/2025,Women's Kurti,Clothing,809,1,809
+ORD1486,9/25/2025,Electric Kettle,Home & Kitchen,1099,3,3297
+ORD1527,10/10/2025,Wireless Mouse,Electronics,699,5,3495
+ORD1379,7/29/2025,Unknown,Clothing,499,3,1497
+ORD1255,,Python Programming Book,Books,569,1,569
+ORD1515,10/6/2025,Bluetooth Headphones,Electronics,1799,1,1799
+ORD1384,7/31/2025,Dumbbell Set,Sports,2249,1,2249
+ORD1314,6/26/2025,Women's Kurti,Clothing,854,1,854
+ORD1085,2/13/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1063,2/3/2025,USB Keyboard,Electronics,899,1,899
+ORD1748,12/31/2025,Mixer Grinder,Home & Kitchen,2849,4,11396
+ORD1137,3/6/2025,Python Programming Book,Books,569,1,569
+ORD1112,2/24/2025,Women's Kurti,Clothing,854,1,854
+ORD1195,4/15/2025,Cricket Bat,Sports,1899,1,1899
+ORD1341,7/10/2025,Football,Sports,799,2,1598
+ORD1179,4/6/2025,Mixer Grinder,Home & Kitchen,2999,2,5998
+ORD1044,1/22/2025,Mixer Grinder,Home & Kitchen,2999,2,5998
+ORD1562,10/24/2025,Python Programming Book,Books,569,2,1138
+ORD1348,7/13/2025,Unknown,Electronics,809,1,809
+ORD1644,11/16/2025,Notebook Set,Books,179,1,179
+ORD1442,8/30/2025,USB Keyboard,Electronics,854,3,2562
+ORD1294,6/14/2025,Hoodie,Clothing,1299,2,2598
+ORD1130,3/3/2025,Cricket Bat,Sports,1709,3,5127
+ORD1694,12/6/2025,Water Bottle,Home & Kitchen,349,3,1047
+ORD1466,9/16/2025,Wireless Mouse,Electronics,699,1,699
+ORD1219,5/1/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1097,2/17/2025,Python Programming Book,Books,569,3,1707
+ORD1125,2/28/2025,Notebook Set,Books,189,1,189
+ORD1730,12/22/2025,Wireless Mouse,Electronics,664,2,1328
+ORD1227,5/5/2025,Football,Sports,799,1,799
+ORD1178,4/6/2025,Hoodie,Clothing,1169,4,4676
+ORD1269,5/31/2025,Hoodie,Clothing,1299,2,2598
+ORD1742,12/28/2025,Hoodie,Clothing,1234,1,1234
+ORD1398,8/8/2025,USB Keyboard,Electronics,809,2,1618
+ORD1729,12/22/2025,Unknown,Clothing,1499,3,4497
+ORD1490,,Women's Kurti,Clothing,899,1,899
+ORD1104,2/20/2025,Denim Jeans,Clothing,1424,2,2848
+ORD1082,2/12/2025,Water Bottle,Home & Kitchen,349,4,1396
+ORD1654,11/18/2025,Yoga Mat,Sports,699,1,699
+ORD1534,10/13/2025,Denim Jeans,Clothing,1499,2,2998
+ORD1459,9/10/2025,Smart Watch,Electronics,3324,1,3324
+ORD1208,4/26/2025,Yoga Mat,Sports,699,2,1398
+ORD1373,7/25/2025,Dumbbell Set,Sports,2374,3,7122
+ORD1265,5/27/2025,Water Bottle,Home & Kitchen,314,3,942
+ORD1488,9/25/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1338,7/8/2025,Power Bank,Electronics,1299,3,3897
+ORD1383,7/31/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1228,5/5/2025,Python Programming Book,Books,569,3,1707
+ORD1676,11/28/2025,Dumbbell Set,Sports,2499,3,7497
+ORD1302,6/19/2025,Python Programming Book,Books,599,3,1797
+ORD1502,10/2/2025,Yoga Mat,Sports,664,1,664
+ORD1276,6/3/2025,Dumbbell Set,Sports,2249,5,11245
+ORD1127,3/1/2025,Self-Help Book,Books,349,2,698
+ORD1493,,Football,Sports,799,3,2397
+ORD1264,5/24/2025,Men's T-Shirt,Clothing,449,2,898
+ORD1684,12/1/2025,Water Bottle,Home & Kitchen,349,2,698
+ORD1200,4/21/2025,Unknown,Clothing,449,4,1796
+ORD1254,5/18/2025,Hoodie,Clothing,1169,5,5845
+ORD1172,4/3/2025,Notebook Set,Books,199,1,199
+ORD1238,,Smart Watch,Electronics,3499,5,17495
+ORD1681,11/30/2025,Women's Kurti,Clothing,854,2,1708
+ORD1037,1/19/2025,Football,Sports,759,2,1518
+ORD1140,3/8/2025,Hoodie,Clothing,1169,1,1169
+ORD1304,6/20/2025,Water Bottle,Home & Kitchen,349,3,1047
+ORD1268,5/31/2025,Notebook Set,Books,179,5,895
+ORD1323,7/1/2025,Water Bottle,Home & Kitchen,314,2,628
+ORD1697,12/7/2025,Football,Sports,799,1,799
+ORD1553,10/20/2025,USB Keyboard,Electronics,854,5,4270
+ORD1213,4/28/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1385,8/1/2025,Water Bottle,Home & Kitchen,349,5,1745
+ORD1469,,Cricket Bat,Sports,1899,2,3798
+ORD1199,,Women's Kurti,Clothing,854,1,854
+ORD1406,8/16/2025,Women's Kurti,Clothing,899,1,899
+ORD1356,7/17/2025,Hoodie,Clothing,1299,3,3897
+ORD1572,10/27/2025,Non-Stick Pan,Home & Kitchen,799,5,3995
+ORD1405,8/15/2025,Yoga Mat,Sports,699,1,699
+ORD1016,1/9/2025,Denim Jeans,Clothing,1424,2,2848
+ORD1164,3/24/2025,Bluetooth Headphones,Electronics,1999,3,5997
+ORD1608,11/3/2025,Smart Watch,Electronics,3324,3,9972
+ORD1303,6/20/2025,Unknown,Clothing,1424,2,2848
+ORD1242,5/11/2025,Notebook Set,Books,199,4,796
+ORD1343,7/10/2025,Dumbbell Set,Sports,2249,1,2249
+ORD1038,1/19/2025,Wireless Mouse,Electronics,699,1,699
+ORD1387,8/2/2025,USB Keyboard,Electronics,899,2,1798
+ORD1455,9/7/2025,Hoodie,Clothing,1299,1,1299
+ORD1207,4/26/2025,Football,Sports,799,5,3995
+ORD1296,6/14/2025,Bluetooth Headphones,Electronics,1799,2,3598
+ORD1610,11/4/2025,Electric Kettle,Home & Kitchen,1044,3,3132
+ORD1588,10/29/2025,Bluetooth Headphones,Electronics,1799,1,1799
+ORD1074,2/9/2025,Men's T-Shirt,Clothing,474,3,1422
+ORD1094,2/16/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1105,2/21/2025,Women's Kurti,Clothing,899,2,1798
+ORD1544,,Self-Help Book,Books,349,1,349
+ORD1733,12/24/2025,Denim Jeans,Clothing,1424,1,1424
+ORD1017,1/10/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1440,8/30/2025,Electric Kettle,Home & Kitchen,1099,3,3297
+ORD1092,2/16/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1089,2/15/2025,Power Bank,Electronics,1299,1,1299
+ORD1451,9/3/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1103,2/19/2025,Mixer Grinder,Home & Kitchen,2699,1,2699
+ORD1239,5/10/2025,Self-Help Book,Books,349,1,349
+ORD1734,12/24/2025,Unknown,Electronics,699,1,699
+Unknown,5/13/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1547,10/18/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1158,3/20/2025,Denim Jeans,Clothing,1424,1,1424
+ORD1480,9/21/2025,Football,Sports,799,4,3196
+ORD1646,,Yoga Mat,Sports,629,2,1258
+ORD1629,11/11/2025,Yoga Mat,Sports,699,1,699
+ORD1019,1/12/2025,Self-Help Book,Books,349,1,349
+ORD1542,10/16/2025,Self-Help Book,Books,314,2,628
+ORD1122,,Python Programming Book,Books,599,1,599
+ORD1541,10/15/2025,Python Programming Book,Books,599,3,1797
+ORD1275,6/3/2025,Men's T-Shirt,Clothing,499,2,998
+ORD1434,8/29/2025,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1685,12/2/2025,Dumbbell Set,Sports,2374,1,2374
+ORD1312,6/23/2025,Power Bank,Electronics,1299,1,1299
+ORD1695,12/6/2025,Cricket Bat,Sports,1804,3,5412
+ORD1638,11/14/2025,Power Bank,Electronics,1299,3,3897
+ORD1182,4/7/2025,Non-Stick Pan,Home & Kitchen,759,1,759
+ORD1185,4/8/2025,Men's T-Shirt,Clothing,474,2,948
+ORD1407,8/16/2025,Denim Jeans,Clothing,1349,1,1349
+ORD1521,10/9/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1381,7/29/2025,Yoga Mat,Sports,629,1,629
+ORD1411,8/17/2025,Hoodie,Clothing,1234,1,1234
+ORD1370,7/24/2025,Women's Kurti,Clothing,899,3,2697
+ORD1622,11/9/2025,Football,Sports,799,1,799
+ORD1652,11/17/2025,Smart Watch,Electronics,3499,2,6998
+ORD1079,2/11/2025,Power Bank,Electronics,1234,3,3702
+ORD1609,11/4/2025,Non-Stick Pan,Home & Kitchen,759,3,2277
+ORD1727,12/21/2025,Unknown,Clothing,899,1,899
+ORD1417,8/19/2025,Cricket Bat,Sports,1899,1,1899
+ORD1068,2/6/2025,Unknown,Sports,2499,2,4998
+ORD1537,10/13/2025,Python Programming Book,Books,539,2,1078
+ORD1078,2/11/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1106,,Python Programming Book,Books,539,1,539
+ORD1596,10/31/2025,Cricket Bat,Sports,1899,2,3798
+ORD1560,10/23/2025,Football,Sports,759,1,759
+ORD1665,11/23/2025,Water Bottle,Home & Kitchen,314,1,314
+ORD1715,12/15/2025,Football,Sports,759,1,759
+ORD1594,10/30/2025,Women's Kurti,Clothing,809,3,2427
+ORD1491,,Denim Jeans,Clothing,1499,4,5996
+ORD1461,9/12/2025,Football,Sports,799,3,2397
+ORD1645,11/16/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1364,7/22/2025,Hoodie,Clothing,1299,1,1299
+ORD1070,2/7/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1549,10/19/2025,Women's Kurti,Clothing,899,1,899
+ORD1161,3/22/2025,Men's T-Shirt,Clothing,449,1,449
+ORD1012,1/7/2025,Cricket Bat,Sports,1804,3,5412
+ORD1145,3/11/2025,Football,Sports,799,2,1598
+ORD1518,10/8/2025,Men's T-Shirt,Clothing,449,5,2245
+ORD1428,8/24/2025,Water Bottle,Home & Kitchen,349,2,698
+ORD1177,4/5/2025,Power Bank,Electronics,1299,4,5196
+ORD1441,8/30/2025,Power Bank,Electronics,1169,2,2338
+ORD1522,10/9/2025,Dumbbell Set,Sports,2374,1,2374
+ORD1667,11/24/2025,Women's Kurti,Clothing,899,2,1798
+ORD1719,12/17/2025,Cricket Bat,Sports,1709,1,1709
+ORD1232,5/6/2025,Cricket Bat,Sports,1899,1,1899
+ORD1211,,Python Programming Book,Books,599,1,599
+ORD1144,3/11/2025,Notebook Set,Books,179,1,179
+ORD1520,,Wireless Mouse,Electronics,699,1,699
+ORD1299,6/18/2025,Mixer Grinder,Home & Kitchen,2699,2,5398
+ORD1429,8/25/2025,Self-Help Book,Books,349,2,698
+ORD1708,12/11/2025,Yoga Mat,Sports,699,1,699
+ORD1009,1/6/2025,Unknown,Home & Kitchen,2999,2,5998
+ORD1157,3/19/2025,Notebook Set,Books,189,3,567
+ORD1540,,Women's Kurti,Clothing,899,1,899
+ORD1507,10/3/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1437,8/29/2025,Self-Help Book,Books,349,1,349
+ORD1267,5/30/2025,Football,Sports,799,2,1598
+ORD1462,9/14/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1577,,Football,Sports,799,3,2397
+ORD1339,,Wireless Mouse,Electronics,699,1,699
+ORD1256,5/18/2025,Wireless Mouse,Electronics,629,1,629
+ORD1642,11/15/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1651,11/17/2025,Wireless Mouse,Electronics,629,2,1258
+ORD1561,10/23/2025,Unknown,Clothing,499,3,1497
+ORD1209,4/27/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1288,6/10/2025,Python Programming Book,Books,569,1,569
+ORD1002,1/1/2025,Men's T-Shirt,Clothing,499,2,998
+ORD1342,,Football,Sports,759,1,759
+ORD1270,5/31/2025,Self-Help Book,Books,349,1,349
+ORD1266,5/30/2025,Yoga Mat,Sports,629,1,629
+ORD1625,11/10/2025,Electric Kettle,Home & Kitchen,1099,1,1099
+ORD1628,11/11/2025,Men's T-Shirt,Clothing,499,4,1996
+Unknown,2/17/2025,Football,Sports,799,3,2397
+ORD1738,12/26/2025,Notebook Set,Books,199,1,199
+ORD1043,1/21/2025,Women's Kurti,Clothing,854,4,3416
+ORD1617,11/7/2025,Power Bank,Electronics,1234,2,2468
+ORD1686,12/2/2025,Cricket Bat,Sports,1899,1,1899
+ORD1046,1/22/2025,Self-Help Book,Books,349,1,349
+ORD1162,3/23/2025,Unknown,Electronics,3499,2,6998
+ORD1289,6/10/2025,Self-Help Book,Books,349,1,349
+ORD1590,10/30/2025,Denim Jeans,Clothing,1499,4,5996
+ORD1683,11/30/2025,Football,Sports,759,1,759
+ORD1726,12/20/2025,Electric Kettle,Home & Kitchen,1099,2,2198
+ORD1576,10/27/2025,Power Bank,Electronics,1299,4,5196
+ORD1316,6/28/2025,Mixer Grinder,Home & Kitchen,2849,1,2849
+ORD1231,5/6/2025,Cricket Bat,Sports,1899,2,3798
+ORD1631,11/12/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1077,2/11/2025,Denim Jeans,Clothing,1424,1,1424
+ORD1741,12/27/2025,Hoodie,Clothing,1234,2,2468
+ORD1248,5/15/2025,Water Bottle,Home & Kitchen,349,1,349
+ORD1477,9/19/2025,Cricket Bat,Sports,1899,1,1899
+ORD1086,2/13/2025,Water Bottle,Home & Kitchen,349,5,1745
+ORD1470,,Mixer Grinder,Home & Kitchen,2999,1,2999
+ORD1226,5/4/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1332,7/5/2025,USB Keyboard,Electronics,809,4,3236
+ORD1234,,Notebook Set,Books,179,5,895
+ORD1589,10/30/2025,Women's Kurti,Clothing,899,1,899
+ORD1476,9/19/2025,Smart Watch,Electronics,3499,1,3499
+ORD1682,11/30/2025,Python Programming Book,Books,569,2,1138
+ORD1600,11/1/2025,Power Bank,Electronics,1299,1,1299
+ORD1422,8/22/2025,Electric Kettle,Home & Kitchen,1044,2,2088
+ORD1183,4/7/2025,Water Bottle,Home & Kitchen,332,2,664
+ORD1618,11/7/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1333,,Smart Watch,Electronics,3499,1,3499
+ORD1439,8/30/2025,Hoodie,Clothing,1299,2,2598
+ORD1050,1/25/2025,Self-Help Book,Books,349,2,698
+ORD1006,1/3/2025,Self-Help Book,Books,349,4,1396
+ORD1530,10/10/2025,Cricket Bat,Sports,1709,1,1709
+ORD1235,5/8/2025,Notebook Set,Books,199,2,398
+ORD1487,9/25/2025,Self-Help Book,Books,332,3,996
+ORD1691,12/4/2025,Women's Kurti,Clothing,899,1,899
+ORD1498,9/30/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1688,12/3/2025,Self-Help Book,Books,349,1,349
+ORD1107,2/22/2025,Non-Stick Pan,Home & Kitchen,759,3,2277
+ORD1444,8/31/2025,Dumbbell Set,Sports,2499,1,2499
+ORD1489,9/25/2025,Water Bottle,Home & Kitchen,314,3,942
+ORD1647,11/16/2025,Football,Sports,799,1,799
+ORD1013,1/9/2025,Men's T-Shirt,Clothing,449,2,898
+ORD1191,4/11/2025,Yoga Mat,Sports,699,2,1398
+ORD1283,6/6/2025,Smart Watch,Electronics,3499,1,3499
+ORD1030,1/16/2025,Bluetooth Headphones,Electronics,1899,3,5697
+ORD1170,3/29/2025,Denim Jeans,Clothing,1424,2,2848
+ORD1181,4/6/2025,Wireless Mouse,Electronics,699,3,2097
+ORD1101,2/19/2025,Cricket Bat,Sports,1899,1,1899
+ORD1198,4/20/2025,Cricket Bat,Sports,1899,1,1899
+ORD1496,9/29/2025,Football,Sports,719,1,719
+ORD1648,11/16/2025,Python Programming Book,Books,599,2,1198
+ORD1745,12/30/2025,Women's Kurti,Clothing,854,2,1708
+ORD1713,12/14/2025,Water Bottle,Home & Kitchen,332,2,664
+ORD1374,7/26/2025,Self-Help Book,Books,349,1,349
+ORD1679,11/29/2025,Yoga Mat,Sports,699,1,699
+ORD1649,11/17/2025,Men's T-Shirt,Clothing,499,1,499
+ORD1414,8/17/2025,Power Bank,Electronics,1299,1,1299
+ORD1132,3/3/2025,Women's Kurti,Clothing,854,1,854
+ORD1040,1/20/2025,Cricket Bat,Sports,1899,5,9495
+ORD1435,8/29/2025,Smart Watch,Electronics,3499,1,3499
+ORD1216,4/29/2025,Football,Sports,799,2,1598
+ORD1556,10/21/2025,Unknown,Home & Kitchen,332,3,996
+ORD1567,10/25/2025,Power Bank,Electronics,1169,1,1169
+ORD1475,9/18/2025,Wireless Mouse,Electronics,699,2,1398
+ORD1457,9/9/2025,Bluetooth Headphones,Electronics,1899,2,3798
+ORD1261,5/22/2025,Notebook Set,Books,199,5,995
+ORD1036,1/19/2025,Non-Stick Pan,Home & Kitchen,799,2,1598
+ORD1310,6/23/2025,Men's T-Shirt,Clothing,474,2,948
+ORD1277,6/3/2025,Wireless Mouse,Electronics,699,1,699
+ORD1637,11/13/2025,Women's Kurti,Clothing,899,3,2697
+ORD1655,11/18/2025,Men's T-Shirt,Clothing,449,1,449
+ORD1623,11/10/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1394,8/5/2025,Football,Sports,799,3,2397
+ORD1108,2/22/2025,Power Bank,Electronics,1299,1,1299
+ORD1724,12/18/2025,Unknown,Books,599,1,599
+ORD1525,10/9/2025,Self-Help Book,Books,349,2,698
+ORD1048,,Football,Sports,799,1,799
+ORD1204,4/25/2025,Cricket Bat,Sports,1899,5,9495
+ORD1710,12/11/2025,Power Bank,Electronics,1234,4,4936
+ORD1632,11/12/2025,Dumbbell Set,Sports,2499,2,4998
+ORD1022,1/14/2025,Self-Help Book,Books,349,1,349
+ORD1403,8/11/2025,Dumbbell Set,Sports,2499,5,12495
+ORD1084,2/12/2025,Cricket Bat,Sports,1899,2,3798
+ORD1131,3/3/2025,Women's Kurti,Clothing,899,2,1798
+ORD1416,8/19/2025,Yoga Mat,Sports,629,1,629
+ORD1698,12/7/2025,Dumbbell Set,Sports,2249,4,8996
+ORD1287,6/9/2025,Power Bank,Electronics,1299,1,1299
+ORD1124,2/28/2025,Python Programming Book,Books,599,2,1198
+ORD1034,1/18/2025,Electric Kettle,Home & Kitchen,1044,3,3132
+ORD1517,10/8/2025,Football,Sports,759,2,1518
+ORD1020,1/12/2025,Women's Kurti,Clothing,854,2,1708
+ORD1711,12/11/2025,Hoodie,Clothing,1169,4,4676
+ORD1220,5/2/2025,Denim Jeans,Clothing,1424,1,1424
+ORD1482,9/24/2025,Dumbbell Set,Sports,2249,4,8996
+ORD1357,7/17/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1225,5/4/2025,Yoga Mat,Sports,629,2,1258
+ORD1093,2/16/2025,Yoga Mat,Sports,664,3,1992
+ORD1152,3/15/2025,Non-Stick Pan,Home & Kitchen,759,5,3795
+ORD1318,6/29/2025,Yoga Mat,Sports,699,2,1398
+ORD1449,9/3/2025,USB Keyboard,Electronics,899,5,4495
+ORD1523,10/9/2025,Wireless Mouse,Electronics,629,2,1258
+ORD1280,6/4/2025,Non-Stick Pan,Home & Kitchen,759,1,759
+ORD1584,10/29/2025,Non-Stick Pan,Home & Kitchen,799,1,799
+ORD1605,11/3/2025,Dumbbell Set,Sports,2249,2,4498
+ORD1350,7/14/2025,USB Keyboard,Electronics,899,1,899
+ORD1375,7/27/2025,Dumbbell Set,Sports,2499,2,4998
+ORD1401,8/10/2025,Unknown,Electronics,1999,4,7996
+ORD1705,12/10/2025,Cricket Bat,Sports,1899,1,1899
+ORD1258,5/20/2025,Football,Sports,799,3,2397
+ORD1073,2/9/2025,Self-Help Book,Books,349,1,349
+ORD1196,4/18/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1484,9/24/2025,Dumbbell Set,Sports,2374,2,4748
+ORD1138,3/7/2025,USB Keyboard,Electronics,899,2,1798
+ORD1495,9/29/2025,Mixer Grinder,Home & Kitchen,2999,2,5998
+ORD1551,10/20/2025,Hoodie,Clothing,1299,1,1299
+ORD1463,9/14/2025,USB Keyboard,Electronics,899,1,899
+ORD1202,4/22/2025,Bluetooth Headphones,Electronics,1899,1,1899
+ORD1313,6/24/2025,USB Keyboard,Electronics,899,2,1798
+ORD1291,6/12/2025,Wireless Mouse,Electronics,699,5,3495
+ORD1190,4/10/2025,Wireless Mouse,Electronics,664,1,664
+ORD1113,2/24/2025,Cricket Bat,Sports,1804,2,3608
+ORD1184,4/7/2025,Wireless Mouse,Electronics,699,1,699
+ORD1153,3/16/2025,Wireless Mouse,Electronics,699,1,699
+ORD1326,7/1/2025,Dumbbell Set,Sports,2249,3,6747
+ORD1704,12/9/2025,Bluetooth Headphones,Electronics,1999,2,3998
+ORD1045,1/22/2025,Bluetooth Headphones,Electronics,1899,3,5697
+ORD1445,,Electric Kettle,Home & Kitchen,989,5,4945
+ORD1007,1/5/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1251,5/16/2025,USB Keyboard,Electronics,854,4,3416
+ORD1076,2/10/2025,USB Keyboard,Electronics,809,1,809
+ORD1513,10/5/2025,Smart Watch,Electronics,3499,1,3499
+ORD1392,8/4/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1433,8/28/2025,Non-Stick Pan,Home & Kitchen,719,2,1438
+ORD1069,2/6/2025,Hoodie,Clothing,1234,2,2468
+ORD1168,3/26/2025,Cricket Bat,Sports,1804,1,1804
+ORD1731,12/22/2025,Unknown,Electronics,1234,3,3702
+ORD1555,,Notebook Set,Books,199,3,597
+ORD1367,7/23/2025,Electric Kettle,Home & Kitchen,1044,1,1044
+ORD1346,7/13/2025,Men's T-Shirt,Clothing,499,3,1497
+ORD1585,10/29/2025,Self-Help Book,Books,349,4,1396
+ORD1536,10/13/2025,Men's T-Shirt,Clothing,474,2,948
+ORD1399,8/8/2025,Smart Watch,Electronics,3324,2,6648
+ORD1186,4/8/2025,Notebook Set,Books,199,1,199
+ORD1349,7/14/2025,USB Keyboard,Electronics,899,3,2697
+ORD1616,11/5/2025,Bluetooth Headphones,Electronics,1999,1,1999
+ORD1212,4/27/2025,Women's Kurti,Clothing,809,2,1618
+ORD1580,10/28/2025,Yoga Mat,Sports,699,2,1398
+ORD1503,10/2/2025,Denim Jeans,Clothing,1499,1,1499
+ORD1538,10/14/2025,Denim Jeans,Clothing,1499,4,5996
+ORD1197,4/20/2025,Python Programming Book,Books,599,1,599
+ORD1176,4/4/2025,Yoga Mat,Sports,699,2,1398
